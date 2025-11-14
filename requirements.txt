@@ -1,0 +1,12 @@
+torch
+torchvision
+numpy
+pandas
+matplotlib
+tqdm
+pyyaml
+Pillow
+scikit-learn
+gradio
+flask
+flask-cors
